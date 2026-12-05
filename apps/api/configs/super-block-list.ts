@@ -36,8 +36,12 @@ export const superBlockStages = [
         path: 'python-programming-fundamentals'
       },
       {
-        name: 'Algorithms and Data Structure',
-        path: 'algorithms-and-data-structure'
+        name: 'Algorithms and Data Structures',
+        path: 'algorithms-and-data-structures'
+      },
+      {
+        name: 'Front End Development',
+        path: 'front-end-development'
       }
     ]
   },
